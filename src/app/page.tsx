@@ -78,8 +78,8 @@ export default function Home() {
     }
   };
 
-  const currentCareerProgress = 52;
-  const currentCyberRiskProgress = 22;
+  const currentCareerProgress = 62;
+  const currentCyberRiskProgress = 39;
 
   return (
     <main
@@ -221,6 +221,8 @@ export default function Home() {
               // Backend & Databases
               { name: "PostgreSQL", icon: "🐘" },
               { name: "SQLite", icon: "🪶" },
+              { name: "SQL Server", icon: "🛢️" },
+              { name: "MySQL", icon: "🐬" },
               { name: "Supabase", icon: "⚡" },
               { name: "Python", icon: "🐍" },
               { name: "FastAPI", icon: "🏎️" },
@@ -253,6 +255,11 @@ export default function Home() {
               { name: "Git / Github", icon: "🔧" },
               { name: "Vercel", icon: "🔼" },
               { name: "Render", icon: "☁️" },
+
+              // Tools & Observability
+              { name: "Jira", icon: "📋" },
+              { name: "Confluence", icon: "📚" },
+              { name: "Kibana", icon: "🔍" },
             ].map((tech, index) => (
               <motion.div
                 key={index}

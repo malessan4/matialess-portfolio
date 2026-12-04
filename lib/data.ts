@@ -113,6 +113,13 @@ export const projectsData: Project[] = [
 
 export const certificatesData: CertificateItem[] = [
   {
+    title: "React JS",
+    titleEn: "React JS",
+    issuer: "Talento Tech",
+    date: "2026",
+    fileUrl: "/certificates/react.pdf",
+  },
+  {
     title: "Javascript / Node.js",
     titleEn: "Javascript & Node.js Backend Development",
     issuer: "Codo a Codo 4.0",
