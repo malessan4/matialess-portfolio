@@ -133,7 +133,6 @@ export const certificatesData: CertificateItem[] = [
     date: "2023-2024",
     fileUrl: "/certificates/java.pdf",
   },
-
   {
     title: "Desarrollo con IA",
     titleEn: "AI Development",
@@ -141,7 +140,6 @@ export const certificatesData: CertificateItem[] = [
     date: "2026",
     fileUrl: "/certificates/Certificado-Matias-Daniel-Alessandrello-jva8cdbv.pdf",
   },
-
   {
     title: "Inmersión Agentes de IA en la práctica",
     titleEn: "Practical AI Agents Immersion",
@@ -149,14 +147,40 @@ export const certificatesData: CertificateItem[] = [
     date: "2026",
     fileUrl: "/certificates/Certificado-Daxus.pdf",
   },
-
-
+  {
+    title: "Hacking Ético: de 0 a Hackear Aplicaciones",
+    titleEn: "Ethical Hacking: From Zero to Application Hacking",
+    issuer: "Big School",
+    date: "2026",
+    fileUrl: "/certificates/Hacking_etico.pdf",
+  },
+  {
+    title: "Introducción a la Inteligencia Artificial",
+    titleEn: "Introduction to Artificial Intelligence",
+    issuer: "Buenos Aires Aprende",
+    date: "2025",
+    fileUrl: "/certificates/IA.pdf",
+  },
   {
     title: "Base de Datos SQL",
     titleEn: "Relational SQL Databases",
     issuer: "Universidad Nacional Guillermo Brown",
     date: "2024",
     fileUrl: "/certificates/SQL.pdf",
+  },
+  {
+    title: "Consumo de APIs con Python",
+    titleEn: "Consuming APIs with Python",
+    issuer: "Código Facilito",
+    date: "2024",
+    fileUrl: "/certificates/Python.pdf",
+  },
+  {
+    title: "Render en el servidor y React Server Components",
+    titleEn: "Server-Side Rendering & React Server Components",
+    issuer: "Código Facilito",
+    date: "2024",
+    fileUrl: "/certificates/react-server.pdf",
   },
   {
     title: "Programación con JavaScript",
